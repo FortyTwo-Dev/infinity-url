@@ -12,11 +12,11 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@nuxtjs/i18n": "10.6.0",
+    "@nuxtjs/i18n": "10.8.0",
     "@pinia/nuxt": "1.0.3",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.1",
     "pinia": "^4.1.0",
-    "vue": "^3.5.45"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "typescript": "^5.9",
